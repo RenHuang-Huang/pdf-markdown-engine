@@ -1,0 +1,7 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+*.zip
+!pdf_engine/source-bundle/*.tar.gz

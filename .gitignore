@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+pdf_engine/source-bundle/*.tar.gz
+!pdf_engine/source-bundle/.gitkeep

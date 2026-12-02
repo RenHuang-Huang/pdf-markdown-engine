@@ -1,0 +1,4 @@
+# AGPL component boundary. Keep Layout absent; compile with --excludes below.
+pymupdf==1.27.2.3
+pymupdf4llm==1.27.2.3
+tabulate==0.10.0

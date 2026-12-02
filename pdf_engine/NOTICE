@@ -1,0 +1,6 @@
+pdf-engine is a separate service using PyMuPDF and PyMuPDF4LLM 1.27.2.3.
+Those components are offered under AGPL-3.0 or an Artifex commercial license.
+This build uses the AGPL path. Their copyright and warranty notices are retained
+in the installed distributions. The full AGPLv3 text is in COPYING.AGPLv3.
+PyMuPDF Layout is not installed or used. See the repository README.md for the matching-source
+build procedure. Deployment and combination license questions require legal review.
